@@ -1,0 +1,10 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+input {
+    width: 160px;
+    height: 30px;
+    font-size: 18px;
+    text-align: right;
+}
